@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --brand-navy: #0E2C5A; --brand-red: #7A0E17; }
+body { background: #f7f9fc; }
+.card { @apply rounded-2xl bg-white border shadow-soft; }
+.btn { @apply inline-flex items-center justify-center px-4 py-2 rounded-lg border font-medium; }
+.btn-primary { @apply bg-[color:var(--brand-navy)] text-white border-[color:var(--brand-navy)]; }
+.btn-ghost { @apply border-gray-300; }
+.badge { @apply inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs border; }
